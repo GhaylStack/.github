@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://ghaylstack.github.io/?lang=en#quick"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-start-en.png" alt="Quick start"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=en#docs"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-guide-en.png" alt="Developer guide"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=en#createProject"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-stack-en.png" alt="Create a project"></a></p>
 
-<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md">العربية</a> · <a href="https://ghaylstack.github.io/?lang=en">Website</a> · <a href="https://ghaylstack.github.io/?lang=en#story">Product tour</a> · <a href="https://github.com/GhaylStack/ghaylstack">Source repository</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.0">v1.0.0 · Experimental mobile client</a></p>
+<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md">العربية</a> · <a href="https://ghaylstack.github.io/?lang=en">Website</a> · <a href="https://ghaylstack.github.io/?lang=en#story">Product tour</a> · <a href="https://github.com/GhaylStack/ghaylstack">Source repository</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.0">v1.0.0 · Experimental mobile client</a> · <a href="https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.0">NuGet</a></p>
 
 ## A workspace for each organization
 
