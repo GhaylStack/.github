@@ -1,28 +1,38 @@
-<p align="center"><img src="https://avatars.githubusercontent.com/u/364181304?v=4" width="96" height="96" alt="GhaylStack"></p>
+![GhaylStack · غَيْل — Enterprise applications with .NET](https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/header.svg)
 
-<h1 align="center">GhaylStack · غَيْل</h1>
+<p align="center"><a href="#product">Product</a> · <a href="#architecture">Architecture</a> · <a href="#availability">Availability</a> · <a href="#arabic">العربية</a></p>
 
-<p align="center"><strong>A .NET foundation for multilingual enterprise applications</strong><br>Built in Oman · Arabic, English and Portuguese</p>
+**GhaylStack** gives .NET teams a starting point for applications that serve multiple organizations. Model departments, route approvals and track service requests in English, Arabic and Portuguese.
 
-<p align="center"><a href="#how-it-works">How it works</a> · <a href="#availability">Availability</a> · <a href="#arabic">العربية</a></p>
+![Tenant branding and English and Arabic appearance settings](https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/tour.svg)
 
-Teams building an internal service desk or an approvals system often start with the same work. They need to model departments, decide who can act on a request, and keep a record of each decision. GhaylStack provides those building blocks so developers can focus on the rules specific to their organization.
+[Dark branding](https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/brand-dark.webp) · [Light branding](https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/brand-light.webp) · [English](https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/dash-en.webp) · [العربية · RTL](https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/dash-ar.webp)
 
-## How it works
+## Product
 
-Imagine a service request from a regional office. The team needs to know who can approve it, who can act while the manager is away, and when an overdue ticket needs attention.
+<table>
+<tr><td width="73%" valign="top"><strong>Operator console</strong><br>Review tenants, users and roles in the Arabic admin interface.</td><td width="27%" valign="top"><strong>Android</strong><br>Tickets, files and inbox.</td></tr>
+<tr><td valign="top"><a href="https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/operator-ar.webp"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/operator-ar.webp" alt="Arabic operator overview"></a></td><td valign="top"><a href="https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/android-poster.webp"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/.github/main/profile/media/android-poster.webp" alt="Android demo workspace"></a></td></tr>
+</table>
 
-| What the team needs | What GhaylStack provides |
+### From request to resolution
+
+A regional office submits a service request. Organizational permissions determine who can approve it. A delegate can act while the manager is away. If a ticket passes its service deadline, the team can escalate it and review the outcome in reports.
+
+### A workspace for each organization
+
+Tenants can apply their own identity. The web clients support light and dark themes, and the Arabic layout reads from right to left. The gallery above uses demonstration data.
+
+## Architecture
+
+The React web clients and optional mobile app share an ASP.NET Core API. The API checks tenant membership and permissions separately. Aspire coordinates local development.
+
+| Layer | Technology |
 | --- | --- |
-| Separate organizations | Tenant settings, identity, branding and access controls |
-| Reflect reporting lines | Organizational hierarchies and permissions scoped to units |
-| Keep decisions moving | Approval workflows and time-limited delegation |
-| Track service commitments | Tickets, service deadlines, escalation and reporting |
-| Work in the team’s language | Localized web interfaces with right-to-left support for Arabic |
-
-**For operators**, the Admin console manages tenants and platform settings. **For each organization**, the Dashboard brings day-to-day work into its own branded workspace. Developers can also include an optional mobile client.
-
-**Technology** &nbsp; .NET 10 · ASP.NET Core · Aspire · PostgreSQL · React · TypeScript
+| Web | React and TypeScript |
+| Application | .NET 10 and ASP.NET Core |
+| Data, cache and files | PostgreSQL, Valkey and RustFS |
+| Mobile | Expo and React Native |
 
 ## Availability
 
