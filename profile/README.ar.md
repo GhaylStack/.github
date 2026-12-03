@@ -1,10 +1,16 @@
 <p align="center"><a href="https://ghaylstack.github.io/?lang=ar"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/wadi-ar.jpg" alt="غَيْل · .NET 11 · PostgreSQL 18.7"></a></p>
 
-<p align="center">غَيْل منصة عُمانية مفتوحة المصدر. امنح كل مؤسسة مساحة بهويتها، ووجّه الطلبات حسب القسم، وفوّض الموافقات، وتابع مهل الخدمة بالعربية والإنجليزية والبرتغالية.</p>
+<p align="center">غَيْل منصة عُمانية مفتوحة المصدر لبناء تطبيقات المؤسسات بالعربية والإنجليزية. خصّص شعار كل مؤسسة وألوانها، وحدّد صلاحيات الأقسام، ونظّم الموافقات، وتابع التذاكر ومواعيد إنجازها.</p>
 
 <p align="center"><a href="https://ghaylstack.github.io/?lang=ar#quick"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-start-ar.png" alt="التشغيل المحلي"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#docs"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-guide-ar.png" alt="دليل المطوّر"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#createProject"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-stack-ar.png" alt="أنشئ مشروعك"></a></p>
 
 <p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.md">English</a> · <a href="https://ghaylstack.github.io/?lang=ar">الموقع الرسمي</a> · <a href="https://ghaylstack.github.io/?lang=ar#story">جولة في غَيْل</a> · <a href="https://github.com/GhaylStack/ghaylstack">مستودع المشروع</a> · معاينة المطوّرين</p>
+
+## مساحة عمل لكل مؤسسة
+
+يدير فريق المنصة المؤسسات من لوحة الإدارة. وفي لوحة المؤسسة، يتابع الموظفون الطلبات والتذاكر وفق صلاحياتهم.
+
+[![مساحة عمل لكل مؤسسة](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-ar.webp)](https://ghaylstack.github.io/?lang=ar#platforms)
 
 ## من الطلب إلى تقرير الخدمة
 
@@ -19,3 +25,7 @@
 - **[الويب والهاتف](https://ghaylstack.github.io/?lang=ar#platforms)** — بُنيت لوحتا الإدارة والمؤسسة باستخدام React، وتطبيق الهاتف باستخدام React Native وExpo. ما زال اختبار أجهزة Android وiPhone الفعلية معلّقًا.
 
 [تصفّح المصدر على GitHub](https://github.com/GhaylStack/ghaylstack) · [MIT](https://github.com/GhaylStack/ghaylstack/blob/main/LICENSE) · [حدود التشغيل](https://github.com/GhaylStack/ghaylstack/blob/main/KNOWN-LIMITATIONS.md)
+
+## شارك في تطوير غَيْل
+
+[دليل المساهمة](https://github.com/GhaylStack/ghaylstack/blob/main/CONTRIBUTING.md) · [تابع المشكلات والمقترحات](https://github.com/GhaylStack/ghaylstack/issues)
