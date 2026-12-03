@@ -22,7 +22,7 @@ An employee submits a request. A manager or delegate reviews it. The service tea
 
 - **[Platform modules](https://ghaylstack.github.io/?lang=en#units)** — Explore 13 modules covering organizations, access, workflows, tickets and reporting.
 - **[Architecture](https://ghaylstack.github.io/?lang=en#architecture)** — The web and mobile clients share an ASP.NET Core API. Aspire coordinates local services and PostgreSQL stores application data.
-- **[Web and mobile](https://ghaylstack.github.io/?lang=en#platforms)** — Admin and Dashboard use React. The mobile client uses React Native and Expo. Physical device testing is pending for Android and iOS.
+- **[Web and mobile](https://ghaylstack.github.io/?lang=en#platforms)** — Admin and Dashboard use React. The mobile client uses React Native and Expo. An earlier Android APK was tested on an x86_64 emulator. The release checks passed 13 mobile tests, started Expo and exported Android and iOS bundles. Physical devices and the iOS simulator remain unverified.
 
 [Browse the source on GitHub](https://github.com/GhaylStack/ghaylstack) · [MIT](https://github.com/GhaylStack/ghaylstack/blob/main/LICENSE) · [Known limitations](https://github.com/GhaylStack/ghaylstack/blob/main/KNOWN-LIMITATIONS.md)
 

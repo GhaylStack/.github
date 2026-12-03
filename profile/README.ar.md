@@ -22,7 +22,7 @@
 
 - **[وحدات غَيْل](https://ghaylstack.github.io/?lang=ar#units)** — تعرّف على الوحدات الثلاث عشرة، من إدارة المؤسسات والصلاحيات إلى التذاكر والتقارير.
 - **[بنية النظام](https://ghaylstack.github.io/?lang=ar#architecture)** — تتصل واجهات الويب والهاتف بخادم ASP.NET Core. ينسّق Aspire تشغيل الخدمات محليًا، وتُحفظ السجلات في PostgreSQL.
-- **[الويب والهاتف](https://ghaylstack.github.io/?lang=ar#platforms)** — بُنيت لوحتا الإدارة والمؤسسة باستخدام React، وتطبيق الهاتف باستخدام React Native وExpo. ما زال اختبار أجهزة Android وiPhone الفعلية معلّقًا.
+- **[الويب والهاتف](https://ghaylstack.github.io/?lang=ar#platforms)** — بُنيت لوحتا الإدارة والمؤسسة باستخدام React، وتطبيق الهاتف باستخدام React Native وExpo. اختُبرت نسخة سابقة من تطبيق Android على محاكي x86_64. وفي فحوصات الإصدار، نجحت اختبارات الهاتف الـ١٣، وعمل خادم Expo، ونجح تصدير حزم Android وiOS. بقي التحقق على أجهزة فعلية ومحاكي iOS.
 
 [تصفّح المصدر على GitHub](https://github.com/GhaylStack/ghaylstack) · [MIT](https://github.com/GhaylStack/ghaylstack/blob/main/LICENSE) · [حدود التشغيل](https://github.com/GhaylStack/ghaylstack/blob/main/KNOWN-LIMITATIONS.md)
 
