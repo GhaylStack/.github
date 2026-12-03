@@ -1,0 +1,21 @@
+<p align="center"><a href="https://ghaylstack.github.io/?lang=ar"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/wadi-ar.jpg" alt="غَيْل · .NET 11 · PostgreSQL 18.7"></a></p>
+
+<p align="center">غَيْل منصة عُمانية مفتوحة المصدر. امنح كل مؤسسة مساحة بهويتها، ووجّه الطلبات حسب القسم، وفوّض الموافقات، وتابع مهل الخدمة بالعربية والإنجليزية والبرتغالية.</p>
+
+<p align="center"><a href="https://ghaylstack.github.io/?lang=ar#quick"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-start-ar.png" alt="التشغيل المحلي"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#docs"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-guide-ar.png" alt="دليل المطوّر"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#createProject"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-stack-ar.png" alt="أنشئ مشروعك"></a></p>
+
+<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.md">English</a> · <a href="https://ghaylstack.github.io/?lang=ar">الموقع الرسمي</a> · <a href="https://ghaylstack.github.io/?lang=ar#story">جولة في غَيْل</a> · <a href="https://github.com/GhaylStack/ghaylstack">مستودع المشروع</a> · معاينة المطوّرين</p>
+
+## من الطلب إلى تقرير الخدمة
+
+يقدّم الموظف طلبًا، ويراجعه المسؤول أو من ينوب عنه. ويمكن لفريق الخدمة متابعة التنفيذ بتذكرة، وتصعيدها عند تجاوز المهلة، ثم مراجعة النتائج في التقارير.
+
+<table><tr><td width="50%" valign="top"><strong>الموافقات والتفويضات</strong><br><a href="https://ghaylstack.github.io/?lang=ar#doc-13"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/workflows_definitions.webp" alt="الموافقات والتفويضات"></a></td><td width="50%" valign="top"><strong>تقارير الخدمة</strong><br><a href="https://ghaylstack.github.io/?lang=ar#doc-15"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/reports.webp" alt="تقارير الخدمة"></a></td></tr></table>
+
+## استكشف المنصة
+
+- **[وحدات غَيْل](https://ghaylstack.github.io/?lang=ar#units)** — تعرّف على الوحدات الثلاث عشرة، من إدارة المؤسسات والصلاحيات إلى التذاكر والتقارير.
+- **[بنية النظام](https://ghaylstack.github.io/?lang=ar#architecture)** — تتصل واجهات الويب والهاتف بخادم ASP.NET Core. ينسّق Aspire تشغيل الخدمات محليًا، وتُحفظ السجلات في PostgreSQL.
+- **[الويب والهاتف](https://ghaylstack.github.io/?lang=ar#platforms)** — بُنيت لوحتا الإدارة والمؤسسة باستخدام React، وتطبيق الهاتف باستخدام React Native وExpo. ما زال اختبار أجهزة Android وiPhone الفعلية معلّقًا.
+
+[تصفّح المصدر على GitHub](https://github.com/GhaylStack/ghaylstack) · [MIT](https://github.com/GhaylStack/ghaylstack/blob/main/LICENSE) · [حدود التشغيل](https://github.com/GhaylStack/ghaylstack/blob/main/KNOWN-LIMITATIONS.md)
