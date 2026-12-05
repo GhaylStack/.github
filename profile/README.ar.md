@@ -6,19 +6,20 @@
 
 <p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.md">English</a> · <a href="https://ghaylstack.github.io/?lang=ar">الموقع الرسمي</a> · <a href="https://ghaylstack.github.io/?lang=ar#story">جولة في غَيْل</a> · <a href="https://github.com/GhaylStack/ghaylstack">مستودع المشروع</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">الإصدار 1.0.2 · الهاتف تجريبي</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">حزم الإصدار</a></p>
 
-### [أنشئ مشروعك بأمر g — نزّل الحزمتين أولًا](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
+### [أنشئ مشروعك بأمر g — التثبيت من NuGet](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2)
 
-```sh
-dotnet new install ./GhaylStack.NET.StarterKit.1.0.2.nupkg
-dotnet tool install --global GhaylStack.CLI --version 1.0.2 --add-source .
+```powershell
+dotnet tool install --global GhaylStack.CLI --version 1.0.2
 g new MyCompany
+cd MyCompany
+.\run-local.cmd
 ```
 
-[تنزيل الأداة والقالب وتثبيتهما من الملفات](https://ghaylstack.github.io/downloads/)
+[أداة غَيْل على NuGet](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2) · [القالب على NuGet](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.2) · [حزم GitHub للتثبيت اليدوي](https://ghaylstack.github.io/downloads/)
 
 ## حالة الإصدار والتشغيل
 
-**الإصدار الحالي على GitHub:** [غَيْل 1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)، و[حزمة القالب 1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)، وأداة CLI بالإصدار 1.0.2. تتضمن حزم الإصدار على GitHub تشغيل Windows بأمر واحد وإعداد HTTPS باستخدام Caddy. ظهور الحزم على NuGet.org يتطلب تحققًا مستقلًا، ويمكن تثبيت ملفات `.nupkg` من صفحة الإصدار مباشرة.
+**الإصدار المستقر 1.0.2** متاح على [GitHub Releases](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2) و**NuGet.org**، وقد نجح [التحقق من نشر الحزمتين في الفهرس العام](https://github.com/GhaylStack/ghaylstack/actions/runs/47535901964). يبدأ مشروع غَيْل على Windows بعد فحص المتطلبات بأمر واحد، ويتوفر Caddy لتشغيل HTTPS في الإنتاج.
 
 [التشغيل السريع على Windows](https://ghaylstack.github.io/docs/ar/quickstart/) · [دليل HTTPS للإنتاج](https://ghaylstack.github.io/docs/ar/deployment/) · [حالة الإصدارات](https://ghaylstack.github.io/docs/ar/releases/)
 
