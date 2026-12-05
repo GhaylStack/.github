@@ -6,19 +6,20 @@
 
 <p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md">العربية</a> · <a href="https://ghaylstack.github.io/?lang=en">Website</a> · <a href="https://ghaylstack.github.io/?lang=en#story">Product tour</a> · <a href="https://github.com/GhaylStack/ghaylstack">Source repository</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">v1.0.2 · Experimental mobile client</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">Release packages</a></p>
 
-### [Create a project with g — download both packages first](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
+### [Create a project with g — install from NuGet.org](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2)
 
-```sh
-dotnet new install ./GhaylStack.NET.StarterKit.1.0.2.nupkg
-dotnet tool install --global GhaylStack.CLI --version 1.0.2 --add-source .
+```powershell
+dotnet tool install --global GhaylStack.CLI --version 1.0.2
 g new MyCompany
+cd MyCompany
+.\run-local.cmd
 ```
 
-[Download both packages and install from files](https://ghaylstack.github.io/downloads/)
+[NuGet CLI](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2) · [StarterKit on NuGet](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.2) · [Offline release packages](https://ghaylstack.github.io/downloads/)
 
 ## Release and setup status
 
-**Latest GitHub release:** [GhaylStack v1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2), [StarterKit 1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2) and CLI 1.0.2. The downloadable GitHub Release includes Windows one-command startup and Caddy HTTPS deployment. Verify NuGet.org indexing separately before using its package feed.
+**Stable v1.0.2** is available both on [GitHub Releases](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2) and **NuGet.org**, confirmed by the [successful publishing and public-feed verification](https://github.com/GhaylStack/ghaylstack/actions/runs/47535901964). Windows startup checks prerequisites and launches Aspire with one command; Caddy supports production HTTPS.
 
 [Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) · [Production HTTPS guide](https://ghaylstack.github.io/docs/en/deployment/) · [Release status](https://ghaylstack.github.io/docs/en/releases/)
 
