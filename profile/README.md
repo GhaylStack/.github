@@ -4,12 +4,13 @@
 
 <p align="center"><a href="https://ghaylstack.github.io/?lang=en#quick"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-start-en.png" alt="Quick start"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=en#docs"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-guide-en.png" alt="Developer guide"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=en#createProject"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-stack-en.png" alt="Create a project"></a></p>
 
-<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md">العربية</a> · <a href="https://ghaylstack.github.io/?lang=en">Website</a> · <a href="https://ghaylstack.github.io/?lang=en#story">Product tour</a> · <a href="https://github.com/GhaylStack/ghaylstack">Source repository</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.1">v1.0.1 · Experimental mobile client</a> · <a href="https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.1">NuGet</a></p>
+<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md">العربية</a> · <a href="https://ghaylstack.github.io/?lang=en">Website</a> · <a href="https://ghaylstack.github.io/?lang=en#story">Product tour</a> · <a href="https://github.com/GhaylStack/ghaylstack">Source repository</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">v1.0.2 · Experimental mobile client</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">NuGet</a></p>
 
-### [Create a project with g](https://www.nuget.org/packages/GhaylStack.CLI/1.0.0)
+### [Create a project with g — download both packages first](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
 
 ```sh
-dotnet tool install --global GhaylStack.CLI
+dotnet new install ./GhaylStack.NET.StarterKit.1.0.2.nupkg
+dotnet tool install --global GhaylStack.CLI --version 1.0.2 --add-source .
 g new MyCompany
 ```
 
@@ -17,7 +18,7 @@ g new MyCompany
 
 ## Release and setup status
 
-**Latest published:** [GhaylStack v1.0.1](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.1), [StarterKit 1.0.1](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.1) and CLI 1.0.0. The next **v1.0.2** update is being prepared; the [Windows one-command and Caddy HTTPS changes](https://github.com/GhaylStack/ghaylstack/pull/7) are not yet a published package.
+**Latest GitHub release:** [GhaylStack v1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2), [StarterKit 1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2) and CLI 1.0.2. The downloadable GitHub Release includes Windows one-command startup and Caddy HTTPS deployment. Verify NuGet.org indexing separately before using its package feed.
 
 [Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) · [Production HTTPS guide](https://ghaylstack.github.io/docs/en/deployment/) · [Release status](https://ghaylstack.github.io/docs/en/releases/)
 
