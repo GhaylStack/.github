@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://ghaylstack.github.io/?lang=ar#quick"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-start-ar.png" alt="التشغيل المحلي"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#docs"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-guide-ar.png" alt="دليل المطوّر"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#createProject"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-stack-ar.png" alt="أنشئ مشروعك"></a></p>
 
-<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.md">English</a> · <a href="https://ghaylstack.github.io/?lang=ar">الموقع الرسمي</a> · <a href="https://ghaylstack.github.io/?lang=ar#story">جولة في غَيْل</a> · <a href="https://github.com/GhaylStack/ghaylstack">مستودع المشروع</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">الإصدار 1.0.2 · الهاتف تجريبي</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">NuGet</a></p>
+<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.md">English</a> · <a href="https://ghaylstack.github.io/?lang=ar">الموقع الرسمي</a> · <a href="https://ghaylstack.github.io/?lang=ar#story">جولة في غَيْل</a> · <a href="https://github.com/GhaylStack/ghaylstack">مستودع المشروع</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">الإصدار 1.0.2 · الهاتف تجريبي</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">حزم الإصدار</a></p>
 
 ### [أنشئ مشروعك بأمر g — نزّل الحزمتين أولًا](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)
 
@@ -18,7 +18,7 @@ g new MyCompany
 
 ## حالة الإصدار والتشغيل
 
-**الإصدار الحالي على GitHub:** [غَيْل 1.0.1](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)، و[حزمة القالب 1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)، وأداة CLI بالإصدار 1.0.2. تتضمن حزم الإصدار على GitHub تشغيل Windows بأمر واحد وإعداد HTTPS باستخدام Caddy. ظهور الحزم على NuGet.org يتطلب تحققًا مستقلًا، ويمكن تثبيت ملفات `.nupkg` من صفحة الإصدار مباشرة.
+**الإصدار الحالي على GitHub:** [غَيْل 1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)، و[حزمة القالب 1.0.2](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2)، وأداة CLI بالإصدار 1.0.2. تتضمن حزم الإصدار على GitHub تشغيل Windows بأمر واحد وإعداد HTTPS باستخدام Caddy. ظهور الحزم على NuGet.org يتطلب تحققًا مستقلًا، ويمكن تثبيت ملفات `.nupkg` من صفحة الإصدار مباشرة.
 
 [التشغيل السريع على Windows](https://ghaylstack.github.io/docs/ar/quickstart/) · [دليل HTTPS للإنتاج](https://ghaylstack.github.io/docs/ar/deployment/) · [حالة الإصدارات](https://ghaylstack.github.io/docs/ar/releases/)
 
