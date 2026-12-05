@@ -15,6 +15,12 @@ g new MyCompany
 
 [Download both packages and install from files](https://ghaylstack.github.io/downloads/)
 
+## Release and setup status
+
+**Latest published:** [GhaylStack v1.0.1](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.1), [StarterKit 1.0.1](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.1) and CLI 1.0.0. The next **v1.0.2** update is being prepared; the [Windows one-command and Caddy HTTPS changes](https://github.com/GhaylStack/ghaylstack/pull/7) are not yet a published package.
+
+[Windows quick start](https://ghaylstack.github.io/docs/en/quickstart/) · [Production HTTPS guide](https://ghaylstack.github.io/docs/en/deployment/) · [Release status](https://ghaylstack.github.io/docs/en/releases/)
+
 ## A workspace for each organization
 
 Platform operators manage organizations in Admin. Each team uses Dashboard to follow requests and tickets within its permissions.
