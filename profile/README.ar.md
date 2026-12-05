@@ -15,6 +15,12 @@ g new MyCompany
 
 [تنزيل الأداة والقالب وتثبيتهما من الملفات](https://ghaylstack.github.io/downloads/)
 
+## حالة الإصدار والتشغيل
+
+**آخر إصدار منشور:** [غَيْل 1.0.1](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.1)، و[حزمة القالب 1.0.1](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.1)، وأداة CLI بالإصدار 1.0.0. يجري تجهيز **1.0.2**، وتتضمن [التعديلات قيد المراجعة](https://github.com/GhaylStack/ghaylstack/pull/7) تشغيل Windows بأمر واحد ونشر HTTPS باستخدام Caddy، ولم تُنشر الحزمة الجديدة بعد.
+
+[التشغيل السريع على Windows](https://ghaylstack.github.io/docs/ar/quickstart/) · [دليل HTTPS للإنتاج](https://ghaylstack.github.io/docs/ar/deployment/) · [حالة الإصدارات](https://ghaylstack.github.io/docs/ar/releases/)
+
 ## مساحة عمل لكل مؤسسة
 
 يدير فريق المنصة المؤسسات من لوحة الإدارة. وفي لوحة المؤسسة، يتابع الموظفون الطلبات والتذاكر وفق صلاحياتهم.
