@@ -51,7 +51,7 @@ class Api:
 
     def call(self, path, payload=None, expected=200, language="ar-OM"):
         headers = {"Accept": "application/json", "tenant": "root",
-                   "Accept-Language": language, "X-FSH-App": "admin"}
+                   "Accept-Language": language, "X-Ghayl-App": "admin"}
         if self.token:
             headers["Authorization"] = "Bearer " + self.token
         body = None
