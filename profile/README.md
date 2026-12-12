@@ -8,17 +8,17 @@
 <h3><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack">GhaylStack</a> · Build apps</h3>
 
 <p>Build a .NET app with separate workspaces, approval workflows and service tickets.<br>
-<a href="https://ghaylstack.github.io/demo/?lang=en"><strong>Browser simulation</strong></a> · <a href="https://ghaylstack.github.io/docs/en/quickstart/">Setup</a> · <a href="https://ghaylstack.github.io/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">Latest&nbsp;release</a></p>
+<a href="https://ghaylstack.github.io/demo/?lang=en"><strong>Browser simulation</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=stack&amp;lang=en#install">Setup</a> · <a href="https://ghaylstack.github.io/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">Latest&nbsp;release</a></p>
 
 <h3><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai">Ghayl AI</a> · Ask your files</h3>
 
 <p>Ask a question in Arabic or English. Check the answer against the cited passage and document version.<br>
-<a href="https://ghaylstack.github.io/ghayl-ai/en/demo/"><strong>Try sample citations</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/en/#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/quickstart/">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">Latest&nbsp;release</a></p>
+<a href="https://ghaylstack.github.io/ghayl-ai/en/demo/"><strong>Try sample citations</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/en/#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=ai&amp;lang=en#install">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">Latest&nbsp;release</a></p>
 
 <h3><img src="media/fleet.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-fleet">Ghayl Fleet</a> · Plan trips</h3>
 
 <p>Book vehicles, assign drivers and schedule maintenance based on mileage.<br>
-<a href="https://ghaylstack.github.io/ghayl-fleet/index.en.html#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/quickstart/">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">Latest&nbsp;release</a></p>
+<a href="https://ghaylstack.github.io/fleet-demo/?lang=en"><strong>Try booking a trip</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/index.en.html#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=fleet&amp;lang=en#install">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">Latest&nbsp;release</a></p>
 
 <details>
 <summary><strong>Screenshots with sample data</strong></summary>
@@ -29,8 +29,8 @@
 <p><strong>Ghayl AI</strong> · An answer with a citation to a sample records policy<br>
 <a href="https://ghaylstack.github.io/ghayl-ai/en/#tour"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-ai/5cefbc255efd7e3475f4ef190d14d81fcdde55eb/branding/showcase/ask-en-dark.png" width="100%" alt="An answer with a citation to a sample records policy"></a></p>
 
-<p><strong>Ghayl Fleet</strong> · Estimated driving time and distance for a sample trip<br>
-<a href="https://ghaylstack.github.io/ghayl-fleet/index.en.html#tour"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-fleet/8833cca33f71343b2cd5ed353af67fd53c311cc2/site/assets/tour/route-en.png" width="100%" alt="Estimated driving time and distance for a sample trip"></a></p>
+<p><strong>Ghayl Fleet</strong> · Fleet dashboard with available vehicles, active trips and maintenance alerts<br>
+<a href="https://ghaylstack.github.io/fleet-demo/?lang=en"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-fleet/87e574f03b7bfdf11a5d56a8770951e828eaf160/branding/showcase/fleet-overview-en.png" width="100%" alt="Fleet dashboard with available vehicles, active trips and maintenance alerts"></a></p>
 
 </details>
 

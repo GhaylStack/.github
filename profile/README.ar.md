@@ -8,17 +8,17 @@
 <h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · طوّر تطبيقك</h3>
 
 <p dir="rtl">طوّر تطبيقات ‎.NET بمساحات عمل مستقلة للمؤسسات ومسارات للموافقات وتذاكر الخدمة.<br>
-<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب المحاكاة</strong></a> · <a href="https://ghaylstack.github.io/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
+<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب المحاكاة</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=stack&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <h3 dir="rtl"><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a> · اسأل مستنداتك</h3>
 
 <p dir="rtl">اسأل بالعربية أو الإنجليزية، وافتح الاستشهاد لمراجعة النص الأصلي وإصدار المستند.<br>
-<a href="https://ghaylstack.github.io/ghayl-ai/ar/demo/"><strong>جرّب أمثلة الاستشهادات</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><strong>جولة تفاعلية</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">آخر&nbsp;إصدار</a></p>
+<a href="https://ghaylstack.github.io/ghayl-ai/ar/demo/"><strong>جرّب أمثلة الاستشهادات</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><strong>جولة تفاعلية</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=ai&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <h3 dir="rtl"><img src="media/fleet.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-fleet/blob/main/README.ar.md">غيل فليت</a> · أدِر أسطولك</h3>
 
 <p dir="rtl">احجز المركبات، وعيّن السائقين، وحدّد مواعيد الصيانة حسب المسافة المقطوعة.<br>
-<a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><strong>جولة في فليت</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">آخر&nbsp;إصدار</a></p>
+<a href="https://ghaylstack.github.io/fleet-demo/?lang=ar"><strong>جرّب حجز رحلة</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><strong>جولة في فليت</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=fleet&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <details dir="rtl">
 <summary><strong>واجهات المشاريع ببيانات تجريبية</strong></summary>
@@ -29,8 +29,8 @@
 <p dir="rtl"><strong>غيل AI</strong> · إجابة مع استشهاد بسياسة افتراضية لحفظ السجلات<br>
 <a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-ai/5cefbc255efd7e3475f4ef190d14d81fcdde55eb/branding/showcase/ask-ar-dark.png" width="100%" alt="إجابة مع استشهاد بسياسة افتراضية لحفظ السجلات"></a></p>
 
-<p dir="rtl"><strong>غيل فليت</strong> · سجل مركبة تجريبية بعد العودة من رحلة<br>
-<a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-fleet/8833cca33f71343b2cd5ed353af67fd53c311cc2/docs/marketing/previews/real-vehicle-ar-desktop.png" width="100%" alt="سجل مركبة تجريبية بعد العودة من رحلة"></a></p>
+<p dir="rtl"><strong>غيل فليت</strong> · لوحة الأسطول تعرض المركبات المتاحة والرحلات الجارية وتنبيهات الصيانة<br>
+<a href="https://ghaylstack.github.io/fleet-demo/?lang=ar"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-fleet/87e574f03b7bfdf11a5d56a8770951e828eaf160/branding/showcase/fleet-overview-ar.png" width="100%" alt="لوحة الأسطول تعرض المركبات المتاحة والرحلات الجارية وتنبيهات الصيانة"></a></p>
 
 </details>
 
