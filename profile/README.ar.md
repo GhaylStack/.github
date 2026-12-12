@@ -1,48 +1,45 @@
-<p align="center"><a href="https://ghaylstack.github.io/?lang=ar"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/wadi-ar.jpg?v=brand103" alt="غَيْل · مفتوح المصدر · مصمّم للمؤسسات · .NET 11 · PostgreSQL 18.7"></a></p>
+<p align="center"><picture>
+  <source media="(max-width: 600px)" srcset="media/ghayl-ar-compact.svg">
+  <img src="media/ghayl-ar.svg" width="100%" alt="غَيْل · تطبيقات المؤسسات والذكاء الاصطناعي وإدارة الأساطيل">
+</picture></p>
 
-<p align="center">غَيْل منصة مفتوحة المصدر لبناء تطبيقات المؤسسات بالعربية والإنجليزية. خصّص شعار كل مؤسسة وألوانها، وحدّد صلاحيات الأقسام، ونظّم الموافقات، وتابع التذاكر ومواعيد إنجازها.</p>
+<p align="center" dir="rtl"><a href="https://github.com/GhaylStack"><strong>English</strong></a> &nbsp; · &nbsp; ابنِ تطبيقك مع غيل ستاك، أو شغّل غيل AI أو غيل فليت على خادمك.</p>
 
-<p align="center"><a href="https://ghaylstack.github.io/?lang=ar#quick"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-start-ar.png" alt="التشغيل المحلي"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#docs"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-guide-ar.png" alt="دليل المطوّر"></a> &nbsp; <a href="https://ghaylstack.github.io/?lang=ar#createProject"><img height="42" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/action-stack-ar.png" alt="أنشئ مشروعك"></a></p>
+<h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · ابنِ تطبيقًا باستخدام ‎.NET</h3>
 
-<p align="center"><a href="https://github.com/GhaylStack/.github/blob/main/profile/README.md">English</a> · <a href="https://ghaylstack.github.io/?lang=ar">الموقع الرسمي</a> · <a href="https://ghaylstack.github.io/?lang=ar#story">جولة في غَيْل</a> · <a href="https://github.com/GhaylStack/ghaylstack">مستودع المشروع</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">الإصدار 1.0.2 · الهاتف تجريبي</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2">حزم الإصدار</a></p>
+<p dir="rtl">خصّص مساحة عمل لكل مؤسسة، ووجّه الطلبات للموافقة، وتابع مواعيد إنجاز التذاكر.<br>
+<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب التطبيق</strong></a> · <a href="https://ghaylstack.github.io/docs/ar/quickstart/">التشغيل المحلي</a> · <a href="https://ghaylstack.github.io/docs/ar/">التوثيق</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر إصدار</a></p>
 
-### [أنشئ مشروعك بأمر g — التثبيت من NuGet](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2)
+<h3 dir="rtl"><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a> · ابحث في مستنداتك</h3>
 
-```powershell
-dotnet tool install --global GhaylStack.CLI --version 1.0.2
-g new MyCompany
-cd MyCompany
-.\run-local.cmd
-```
+<p dir="rtl">اطرح سؤالك بالعربية أو الإنجليزية، ثم افتح الاستشهاد لمراجعة النص الذي استندت إليه الإجابة وإصدار المستند.<br>
+<a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><strong>جولة في المساعد</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/quickstart/">التشغيل المحلي</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/">التوثيق</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">آخر إصدار</a></p>
 
-[أداة غَيْل على NuGet](https://www.nuget.org/packages/GhaylStack.CLI/1.0.2) · [القالب على NuGet](https://www.nuget.org/packages/GhaylStack.NET.StarterKit/1.0.2) · [حزم GitHub للتثبيت اليدوي](https://ghaylstack.github.io/downloads/)
+<h3 dir="rtl"><img src="media/fleet.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-fleet/blob/main/README.ar.md">غيل فليت</a> · أدِر أسطولك</h3>
 
-## حالة الإصدار والتشغيل
+<p dir="rtl">احجز مركبة وحدّد السائق، ثم سجّل قراءة العدّاد عند العودة وحدّد موعد الصيانة المقبلة.<br>
+<a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><strong>استكشف تطبيق الويب</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/quickstart/">التشغيل المحلي</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/">التوثيق</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">آخر إصدار</a></p>
 
-**الإصدار المستقر 1.0.2** متاح على [GitHub Releases](https://github.com/GhaylStack/ghaylstack/releases/tag/v1.0.2) و**NuGet.org**، وقد نجح [التحقق من نشر الحزمتين في الفهرس العام](https://github.com/GhaylStack/ghaylstack/actions/runs/47535901964). يبدأ مشروع غَيْل على Windows بعد فحص المتطلبات بأمر واحد، ويتوفر Caddy لتشغيل HTTPS في الإنتاج.
+<details dir="rtl">
+<summary><strong>شاهد واجهات المشاريع الثلاثة ببيانات تجريبية</strong></summary>
 
-[التشغيل السريع على Windows](https://ghaylstack.github.io/docs/ar/quickstart/) · [دليل HTTPS للإنتاج](https://ghaylstack.github.io/docs/ar/deployment/) · [حالة الإصدارات](https://ghaylstack.github.io/docs/ar/releases/)
+<p dir="rtl"><strong>غيل ستاك</strong> · تخصيص مظهر مساحة العمل<br>
+<a href="https://ghaylstack.github.io/demo/?lang=ar"><img src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/f9c552ffd44e75c12d00747af4a31c101bb4f512/branding/showcase/dash-ar.webp" width="100%" alt="تخصيص مظهر مساحة العمل"></a></p>
 
-## مساحة عمل لكل مؤسسة
+<p dir="rtl"><strong>غيل AI</strong> · إجابة مع استشهاد بسياسة افتراضية لحفظ السجلات<br>
+<a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-ai/5cefbc255efd7e3475f4ef190d14d81fcdde55eb/branding/showcase/ask-ar-dark.png" width="100%" alt="إجابة مع استشهاد بسياسة افتراضية لحفظ السجلات"></a></p>
 
-يدير فريق المنصة المؤسسات من لوحة الإدارة. وفي لوحة المؤسسة، يتابع الموظفون الطلبات والتذاكر وفق صلاحياتهم.
+<p dir="rtl"><strong>غيل فليت</strong> · سجل مركبة تجريبية بعد العودة من رحلة<br>
+<a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><img src="https://raw.githubusercontent.com/GhaylStack/ghayl-fleet/8833cca33f71343b2cd5ed353af67fd53c311cc2/docs/marketing/previews/real-vehicle-ar-desktop.png" width="100%" alt="سجل مركبة تجريبية بعد العودة من رحلة"></a></p>
 
-[![مساحة عمل لكل مؤسسة](https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/dash-ar.webp)](https://ghaylstack.github.io/?lang=ar#platforms)
+</details>
 
-## من الطلب إلى تقرير الخدمة
+<details dir="rtl">
+<summary><strong>قارن مخططات البنية التقنية</strong></summary>
 
-يقدّم الموظف طلبًا، ويراجعه المسؤول أو من ينوب عنه. ويمكن لفريق الخدمة متابعة التنفيذ بتذكرة، وتصعيدها عند تجاوز المهلة، ثم مراجعة النتائج في التقارير.
+<p dir="rtl">تستخدم المشاريع الثلاثة ASP.NET Core وPostgreSQL، ويمكن تشغيل كل مشروع على حدة. افتح مخطط المشروع لتعرف كيف تتصل واجهاته بالخدمات وقواعد البيانات.<br>
+<a href="https://github.com/GhaylStack/ghaylstack/blob/main/branding/showcase/architecture-ar.svg">غيل ستاك</a> · <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/branding/showcase/ai-architecture-ar.svg">غيل AI</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/blob/main/branding/showcase/architecture-ar.svg">غيل فليت</a></p>
 
-<table><tr><td width="50%" valign="top"><strong>الموافقات والتفويضات</strong><br><a href="https://ghaylstack.github.io/?lang=ar#doc-13"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/workflows_definitions.webp" alt="الموافقات والتفويضات"></a></td><td width="50%" valign="top"><strong>تقارير الخدمة</strong><br><a href="https://ghaylstack.github.io/?lang=ar#doc-15"><img width="100%" src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/main/branding/showcase/reports.webp" alt="تقارير الخدمة"></a></td></tr></table>
+</details>
 
-## استكشف المنصة
-
-- **[وحدات غَيْل](https://ghaylstack.github.io/?lang=ar#units)** — تعرّف على الوحدات الثلاث عشرة، من إدارة المؤسسات والصلاحيات إلى التذاكر والتقارير.
-- **[بنية النظام](https://ghaylstack.github.io/?lang=ar#architecture)** — تتصل واجهات الويب والهاتف بخادم ASP.NET Core. ينسّق Aspire تشغيل الخدمات محليًا، وتُحفظ السجلات في PostgreSQL.
-- **[الويب والهاتف](https://ghaylstack.github.io/?lang=ar#platforms)** — بُنيت لوحتا الإدارة والمؤسسة باستخدام React، وتطبيق الهاتف باستخدام React Native وExpo. اختُبرت نسخة سابقة من تطبيق Android على محاكي x86_64. وفي فحوصات الإصدار، نجحت اختبارات الهاتف الـ١٣، وعمل خادم Expo، ونجح تصدير حزم Android وiOS. بقي التحقق على أجهزة فعلية ومحاكي iOS.
-
-[تصفّح المصدر على GitHub](https://github.com/GhaylStack/ghaylstack) · [MIT](https://github.com/GhaylStack/ghaylstack/blob/main/LICENSE) · [حدود التشغيل](https://github.com/GhaylStack/ghaylstack/blob/main/KNOWN-LIMITATIONS.md)
-
-## شارك في تطوير غَيْل
-
-[دليل المساهمة](https://github.com/GhaylStack/ghaylstack/blob/main/CONTRIBUTING.md) · [تابع المشكلات والمقترحات](https://github.com/GhaylStack/ghaylstack/issues)
+<p dir="rtl">للإبلاغ عن مشكلة أو اقتراح ميزة، اختر مشروعك<br><a href="https://github.com/GhaylStack/ghaylstack/issues">غيل ستاك</a> · <a href="https://github.com/GhaylStack/ghayl-ai/issues">غيل AI</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/issues">غيل فليت</a></p>

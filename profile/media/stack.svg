@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>@media (prefers-reduced-motion:no-preference){.part{animation:gesture 2.6s ease-in-out 0s 1}}@keyframes gesture{45%{transform:translateY(-2.5px)}}</style>
+  <rect width="32" height="32" rx="8" fill="#0B2638"/>
+  <g stroke="#45DDE4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="part" d="m6 12 10-5 10 5-10 5z" fill="#12B8C4" fill-opacity=".28"/><path d="m6 16.5 10 5 10-5m-20 4.5 10 5 10-5"/></g>
+</svg>
