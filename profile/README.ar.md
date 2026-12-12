@@ -8,12 +8,12 @@
 <h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · طوّر تطبيقك</h3>
 
 <p dir="rtl">طوّر تطبيقات ‎.NET بمساحات عمل مستقلة للمؤسسات ومسارات للموافقات وتذاكر الخدمة.<br>
-<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب التطبيق</strong></a> · <a href="https://ghaylstack.github.io/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
+<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب المحاكاة</strong></a> · <a href="https://ghaylstack.github.io/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <h3 dir="rtl"><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a> · اسأل مستنداتك</h3>
 
 <p dir="rtl">اسأل بالعربية أو الإنجليزية، وافتح الاستشهاد لمراجعة النص الأصلي وإصدار المستند.<br>
-<a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><strong>جولة تفاعلية</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">آخر&nbsp;إصدار</a></p>
+<a href="https://ghaylstack.github.io/ghayl-ai/ar/demo/"><strong>جرّب أمثلة الاستشهادات</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><strong>جولة تفاعلية</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <h3 dir="rtl"><img src="media/fleet.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-fleet/blob/main/README.ar.md">غيل فليت</a> · أدِر أسطولك</h3>
 

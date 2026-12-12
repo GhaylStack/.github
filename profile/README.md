@@ -8,12 +8,12 @@
 <h3><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack">GhaylStack</a> · Build apps</h3>
 
 <p>Build a .NET app with separate workspaces, approval workflows and service tickets.<br>
-<a href="https://ghaylstack.github.io/demo/?lang=en"><strong>Demo</strong></a> · <a href="https://ghaylstack.github.io/docs/en/quickstart/">Setup</a> · <a href="https://ghaylstack.github.io/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">Latest&nbsp;release</a></p>
+<a href="https://ghaylstack.github.io/demo/?lang=en"><strong>Browser simulation</strong></a> · <a href="https://ghaylstack.github.io/docs/en/quickstart/">Setup</a> · <a href="https://ghaylstack.github.io/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">Latest&nbsp;release</a></p>
 
 <h3><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai">Ghayl AI</a> · Ask your files</h3>
 
 <p>Ask a question in Arabic or English. Check the answer against the cited passage and document version.<br>
-<a href="https://ghaylstack.github.io/ghayl-ai/en/#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/quickstart/">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">Latest&nbsp;release</a></p>
+<a href="https://ghaylstack.github.io/ghayl-ai/en/demo/"><strong>Try sample citations</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/en/#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/quickstart/">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">Latest&nbsp;release</a></p>
 
 <h3><img src="media/fleet.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-fleet">Ghayl Fleet</a> · Plan trips</h3>
 
