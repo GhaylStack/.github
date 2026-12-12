@@ -3,25 +3,25 @@
   <img src="media/ghayl-ar.svg" width="100%" alt="غَيْل · تطبيقات المؤسسات والذكاء الاصطناعي وإدارة الأساطيل">
 </picture></p>
 
-<p align="center" dir="rtl"><a href="https://github.com/GhaylStack"><strong>English</strong></a> &nbsp; · &nbsp; ابنِ تطبيقك مع غيل ستاك، أو شغّل غيل AI أو غيل فليت على خادمك.</p>
+<p align="center" dir="rtl"><strong>العربية</strong> · <a href="https://github.com/GhaylStack"><strong>English</strong></a><br>يمكنك تشغيل كل مشروع على خادمك بشكل مستقل.</p>
 
-<h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · ابنِ تطبيقًا باستخدام ‎.NET</h3>
+<h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · طوّر تطبيقك</h3>
 
-<p dir="rtl">خصّص مساحة عمل لكل مؤسسة، ووجّه الطلبات للموافقة، وتابع مواعيد إنجاز التذاكر.<br>
-<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب التطبيق</strong></a> · <a href="https://ghaylstack.github.io/docs/ar/quickstart/">التشغيل المحلي</a> · <a href="https://ghaylstack.github.io/docs/ar/">التوثيق</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر إصدار</a></p>
+<p dir="rtl">طوّر تطبيقات ‎.NET بمساحات عمل مستقلة للمؤسسات ومسارات للموافقات وتذاكر الخدمة.<br>
+<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب التطبيق</strong></a> · <a href="https://ghaylstack.github.io/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
 
-<h3 dir="rtl"><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a> · ابحث في مستنداتك</h3>
+<h3 dir="rtl"><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a> · اسأل مستنداتك</h3>
 
-<p dir="rtl">اطرح سؤالك بالعربية أو الإنجليزية، ثم افتح الاستشهاد لمراجعة النص الذي استندت إليه الإجابة وإصدار المستند.<br>
-<a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><strong>جولة في المساعد</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/quickstart/">التشغيل المحلي</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/">التوثيق</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">آخر إصدار</a></p>
+<p dir="rtl">اسأل بالعربية أو الإنجليزية، وافتح الاستشهاد لمراجعة النص الأصلي وإصدار المستند.<br>
+<a href="https://ghaylstack.github.io/ghayl-ai/ar/#tour"><strong>جولة تفاعلية</strong></a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-ai/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <h3 dir="rtl"><img src="media/fleet.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-fleet/blob/main/README.ar.md">غيل فليت</a> · أدِر أسطولك</h3>
 
-<p dir="rtl">احجز مركبة وحدّد السائق، ثم سجّل قراءة العدّاد عند العودة وحدّد موعد الصيانة المقبلة.<br>
-<a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><strong>استكشف تطبيق الويب</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/quickstart/">التشغيل المحلي</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/">التوثيق</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">آخر إصدار</a></p>
+<p dir="rtl">احجز المركبات، وعيّن السائقين، وحدّد مواعيد الصيانة حسب المسافة المقطوعة.<br>
+<a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><strong>جولة في فليت</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/quickstart/">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <details dir="rtl">
-<summary><strong>شاهد واجهات المشاريع الثلاثة ببيانات تجريبية</strong></summary>
+<summary><strong>واجهات المشاريع ببيانات تجريبية</strong></summary>
 
 <p dir="rtl"><strong>غيل ستاك</strong> · تخصيص مظهر مساحة العمل<br>
 <a href="https://ghaylstack.github.io/demo/?lang=ar"><img src="https://raw.githubusercontent.com/GhaylStack/ghaylstack/f9c552ffd44e75c12d00747af4a31c101bb4f512/branding/showcase/dash-ar.webp" width="100%" alt="تخصيص مظهر مساحة العمل"></a></p>
@@ -35,7 +35,7 @@
 </details>
 
 <details dir="rtl">
-<summary><strong>قارن مخططات البنية التقنية</strong></summary>
+<summary><strong>مخططات البنية التقنية</strong></summary>
 
 <p dir="rtl">تستخدم المشاريع الثلاثة ASP.NET Core وPostgreSQL، ويمكن تشغيل كل مشروع على حدة. افتح مخطط المشروع لتعرف كيف تتصل واجهاته بالخدمات وقواعد البيانات.<br>
 <a href="https://github.com/GhaylStack/ghaylstack/blob/main/branding/showcase/architecture-ar.svg">غيل ستاك</a> · <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/branding/showcase/ai-architecture-ar.svg">غيل AI</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/blob/main/branding/showcase/architecture-ar.svg">غيل فليت</a></p>
