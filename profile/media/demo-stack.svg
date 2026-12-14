@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="204" viewBox="0 0 360 204" color="#75f1da" fill="none" role="img" aria-labelledby="title">
+<title id="title">GhaylStack</title>
+<defs>
+<radialGradient id="light" cx=".55" cy=".28" r=".9"><stop stop-color="#184f56"/><stop offset="1" stop-color="#09182a"/></radialGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="currentColor" opacity=".23"/></pattern>
+</defs>
+<rect x="1" y="1" width="358" height="202" rx="19" fill="url(#light)" stroke="#75f1da" stroke-opacity=".6"/>
+<rect x="3" y="3" width="354" height="137" rx="18" fill="url(#dots)"/>
+<path d="M24 30v-8h8M324 22h10v10M24 138h312" opacity=".5" stroke="currentColor" stroke-width="2"/>
+<g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+<g transform="rotate(-10 174 78)"><rect x="107" y="28" width="139" height="80" rx="10" opacity=".5"/><path d="M122 43h52"/></g>
+<path d="M111 46H241Q250 46 250 55V73A13 13 0 0 0 250 99V116Q250 125 241 125H111Q102 125 102 116V99A13 13 0 0 0 102 73V55Q102 46 111 46Z" fill="#102f3c"/>
+<path d="M209 49V122" stroke-dasharray="5 5"/><path d="M127 69h28M127 84h58M127 99h45" stroke-linecap="round"/>
+<circle cx="246" cy="112" r="22" fill="#13635e"/><path d="M236 112l7 7 13-15" stroke="white" stroke-width="4" stroke-linecap="round"/></g>
+<text x="24" y="181" style="font:bold 33px Arial,sans-serif;letter-spacing:-1px" fill="white">GhaylStack</text>
+<path d="M301 172l22-21m-20 0h20v20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
