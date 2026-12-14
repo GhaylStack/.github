@@ -9,7 +9,7 @@
 <tr>
   <th scope="row" align="right"><img src="media/stack.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/demo/?lang=ar#tickets">افتح تذكرة خدمة</a></td>
-  <td><a href="https://ghaylstack.github.io/downloads/" title="غيل ستاك · الحِزم">الحِزم</a></td>
+  <td><a href="https://github.com/GhaylStack/ghaylstack/releases/download/v1.1.0/ghaylstack-1.1.0-source.zip" title="GhaylStack · v1.1.0">ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/ai.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a></th>
@@ -22,44 +22,44 @@
   <td><a href="https://github.com/GhaylStack/ghayl-fleet/releases/download/v1.1.0/ghayl-fleet-v1.1.0.zip" title="غيل فليت · ZIP">ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/flow.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-flow/blob/codex/ghayl-experience/README.ar.md">غيل فلو</a></th>
+  <th scope="row" align="right"><img src="media/flow.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-flow/blob/preview/README.ar.md">غيل فلو</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-flow/">وجّه طلب شراء</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-flow/archive/refs/heads/codex/ghayl-experience.zip" title="غيل فلو · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-flow/archive/refs/heads/preview.zip" title="غيل فلو · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/docs.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-docs/blob/codex/ghayl-experience/README.ar.md">غيل دوكس</a></th>
+  <th scope="row" align="right"><img src="media/docs.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-docs/blob/preview/README.ar.md">غيل دوكس</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-docs/">تابع خطابًا واردًا</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-docs/archive/refs/heads/codex/ghayl-experience.zip" title="غيل دوكس · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-docs/archive/refs/heads/preview.zip" title="غيل دوكس · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/studio.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-studio/blob/codex/ghayl-experience/README.ar.md">غيل ستوديو</a></th>
+  <th scope="row" align="right"><img src="media/studio.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-studio/blob/preview/README.ar.md">غيل ستوديو</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-studio/">صمّم نموذجًا</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-studio/archive/refs/heads/codex/ghayl-experience.zip" title="غيل ستوديو · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-studio/archive/refs/heads/preview.zip" title="غيل ستوديو · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/assets.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-assets/blob/codex/ghayl-experience/README.ar.md">غيل للأصول</a></th>
+  <th scope="row" align="right"><img src="media/assets.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-assets/blob/preview/README.ar.md">غيل للأصول</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-assets/">تتبّع عهدة</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-assets/archive/refs/heads/codex/ghayl-experience.zip" title="غيل للأصول · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-assets/archive/refs/heads/preview.zip" title="غيل للأصول · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/geo.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-geo/blob/codex/ghayl-experience/README.ar.md">غيل جيو</a></th>
+  <th scope="row" align="right"><img src="media/geo.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-geo/blob/preview/README.ar.md">غيل جيو</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-geo/">حدّد الأصول القريبة</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-geo/archive/refs/heads/codex/ghayl-experience.zip" title="غيل جيو · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-geo/archive/refs/heads/preview.zip" title="غيل جيو · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/projects.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-projects/blob/codex/ghayl-experience/README.ar.md">غيل للمشاريع</a></th>
+  <th scope="row" align="right"><img src="media/projects.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-projects/blob/preview/README.ar.md">غيل للمشاريع</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-projects/">اكتشف سبب التأخّر</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-projects/archive/refs/heads/codex/ghayl-experience.zip" title="غيل للمشاريع · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-projects/archive/refs/heads/preview.zip" title="غيل للمشاريع · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/insight.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-insight/blob/codex/ghayl-experience/README.ar.md">غيل إنسايت</a></th>
+  <th scope="row" align="right"><img src="media/insight.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-insight/blob/preview/README.ar.md">غيل إنسايت</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-insight/">راجع إجمالي المبيعات</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-insight/archive/refs/heads/codex/ghayl-experience.zip" title="غيل إنسايت · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-insight/archive/refs/heads/preview.zip" title="غيل إنسايت · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
-  <th scope="row" align="right"><img src="media/shield.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-shield/blob/codex/ghayl-experience/README.ar.md">غيل شيلد</a></th>
+  <th scope="row" align="right"><img src="media/shield.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-shield/blob/preview/README.ar.md">غيل شيلد</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-shield/">راجع مخاطر المورّد</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-shield/archive/refs/heads/codex/ghayl-experience.zip" title="غيل شيلد · شفرة ZIP">شفرة ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-shield/archive/refs/heads/preview.zip" title="غيل شيلد · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 </tbody>
 </table>
@@ -84,7 +84,7 @@
 <h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · طوّر تطبيقك</h3>
 
 <p dir="rtl">طوّر تطبيقات ‎.NET بمساحات عمل مستقلة للمؤسسات ومسارات للموافقات وتذاكر الخدمة.<br>
-<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب المحاكاة</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=stack&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
+<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب المحاكاة</strong></a> · <a href="https://ghaylstack.github.io/downloads/">NuGet</a> · <a href="https://ghaylstack.github.io/easy/?app=stack&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <h3 dir="rtl"><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a> · اسأل مستنداتك</h3>
 

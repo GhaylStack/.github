@@ -100,17 +100,17 @@ class ProfileTest(TestCase):
                 SITE + f"fleet-demo/?lang={language}",
             ])
             self.assertEqual([row[2] for row in rows[:3]], [
-                SITE + "downloads/",
+                ORG + "ghaylstack/releases/download/v1.1.0/ghaylstack-1.1.0-source.zip",
                 ORG + "ghayl-ai/releases/download/v1.0.0/ghayl-ai-1.0.0.tar.gz",
                 ORG + "ghayl-fleet/releases/download/v1.1.0/ghayl-fleet-v1.1.0.zip",
             ])
             for key, row in zip(PREVIEWS, rows[3:], strict=True):
                 repo = f"ghayl-{key}/"
-                source = "tree/codex/ghayl-experience" if language == "en" else "blob/codex/ghayl-experience/README.ar.md"
+                source = "tree/preview" if language == "en" else "blob/preview/README.ar.md"
                 self.assertEqual(row, [
                     ORG + repo + source,
                     SITE + repo + ("index.en.html" if language == "en" else ""),
-                    ORG + repo + "archive/refs/heads/codex/ghayl-experience.zip",
+                    ORG + repo + "archive/refs/heads/preview.zip",
                 ])
                 self.assertIn("/" + repo + "docs/", profile.destinations)
 
