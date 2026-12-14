@@ -1,13 +1,85 @@
-<p align="center"><picture>
-  <source media="(max-width: 600px)" srcset="media/ghayl-en-compact.svg">
-  <img src="media/ghayl-en.svg" width="100%" alt="GhaylStack · Apps, document AI and fleet management">
-</picture></p>
+<p align="center"><img src="media/wadi.svg" width="100%" alt="GhaylStack · غَيْل"></p>
 
-<p align="center" dir="ltr"><strong>English</strong> · <a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md"><strong>العربية</strong></a><br>Run each project independently on your own server.</p>
+<p align="center" dir="ltr"><strong>English</strong> · <a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md"><strong>العربية</strong></a>　 Choose a task to try with sample data. Select a product name to browse its code.</p>
+
+<div align="center">
+<table dir="ltr">
+<thead><tr><th scope="col" width="205">Product</th><th scope="col" width="398">Try a demo</th><th scope="col" width="185">Get files</th></tr></thead>
+<tbody>
+<tr>
+  <th scope="row" align="left"><img src="media/stack.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghaylstack">GhaylStack</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/demo/?lang=en#tickets">Log a ticket</a></td>
+  <td><a href="https://ghaylstack.github.io/downloads/" title="GhaylStack · CLI and project template">NuGet</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/ai.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-ai">Ghayl AI</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-ai/en/demo/#retention">Check a citation</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-ai/releases/download/v1.0.0/ghayl-ai-1.0.0.tar.gz" title="Ghayl AI · TAR.GZ">TAR.GZ</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/fleet.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-fleet">Fleet</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/fleet-demo/?lang=en">Book a vehicle</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-fleet/releases/download/v1.1.0/ghayl-fleet-v1.1.0.zip" title="Fleet · ZIP">ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/flow.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-flow/tree/codex/ghayl-experience">Flow</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-flow/index.en.html">Route a request</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-flow/archive/refs/heads/codex/ghayl-experience.zip" title="Flow · Source ZIP">Source ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/docs.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-docs/tree/codex/ghayl-experience">Docs</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-docs/index.en.html">Track a letter</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-docs/archive/refs/heads/codex/ghayl-experience.zip" title="Docs · Source ZIP">Source ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/studio.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-studio/tree/codex/ghayl-experience">Studio</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-studio/index.en.html">Design a form</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-studio/archive/refs/heads/codex/ghayl-experience.zip" title="Studio · Source ZIP">Source ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/assets.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-assets/tree/codex/ghayl-experience">Assets</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-assets/index.en.html">Trace a handover</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-assets/archive/refs/heads/codex/ghayl-experience.zip" title="Assets · Source ZIP">Source ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/geo.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-geo/tree/codex/ghayl-experience">Geo</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-geo/index.en.html">Find nearby assets</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-geo/archive/refs/heads/codex/ghayl-experience.zip" title="Geo · Source ZIP">Source ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/projects.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-projects/tree/codex/ghayl-experience">Projects</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-projects/index.en.html">Find a blocker</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-projects/archive/refs/heads/codex/ghayl-experience.zip" title="Projects · Source ZIP">Source ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/insight.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-insight/tree/codex/ghayl-experience">Insight</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-insight/index.en.html">Check a sales total</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-insight/archive/refs/heads/codex/ghayl-experience.zip" title="Insight · Source ZIP">Source ZIP</a></td>
+</tr>
+<tr>
+  <th scope="row" align="left"><img src="media/shield.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-shield/tree/codex/ghayl-experience">Shield</a></th>
+  <td align="left"><a href="https://ghaylstack.github.io/ghayl-shield/index.en.html">Review vendor risk</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-shield/archive/refs/heads/codex/ghayl-experience.zip" title="Shield · Source ZIP">Source ZIP</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>Before downloading</strong> · GhaylStack offers a CLI and project template. AI and Fleet offer versioned source packages. Each <strong>Source ZIP</strong> contains the current preview code, which may change between downloads. Use a test environment and keep private data out of demos.</p>
+
+<details>
+<summary><strong>Read the eight preview guides</strong></summary>
+
+<p><a href="https://ghaylstack.github.io/ghayl-flow/docs/en/">Flow</a> · <a href="https://ghaylstack.github.io/ghayl-docs/docs/en/">Docs</a> · <a href="https://ghaylstack.github.io/ghayl-studio/docs/en/">Studio</a> · <a href="https://ghaylstack.github.io/ghayl-assets/docs/en/">Assets</a> · <a href="https://ghaylstack.github.io/ghayl-geo/docs/en/">Geo</a> · <a href="https://ghaylstack.github.io/ghayl-projects/docs/en/">Projects</a> · <a href="https://ghaylstack.github.io/ghayl-insight/docs/en/">Insight</a> · <a href="https://ghaylstack.github.io/ghayl-shield/docs/en/">Shield</a></p>
+
+</details>
+
+<details>
+<summary><strong>Set up GhaylStack, AI or Fleet and read the guides</strong></summary>
 
 <p align="center" dir="ltr"><a href="https://ghaylstack.github.io/demo/?lang=en"><img src="media/demo-stack.svg" width="32%" alt="GhaylStack · Create a ticket"></a> <a href="https://ghaylstack.github.io/ghayl-ai/en/demo/"><img src="media/demo-ai.svg" width="32%" alt="Ghayl AI · Check a citation"></a> <a href="https://ghaylstack.github.io/fleet-demo/?lang=en"><img src="media/demo-fleet.svg" width="32%" alt="Ghayl Fleet · Book a vehicle"></a></p>
 
-<p align="center" dir="ltr"><a href="https://ghaylstack.github.io/launch/en/"><strong>Compare the three browser demos</strong></a> · <a href="https://ghaylstack.github.io/?lang=en#products">Browse guides by product</a> · <a href="https://ghaylstack.github.io/library/en/"><strong>Search all three handbooks</strong></a><br>Try the sample records first. Keep private files and real customer data out of the demos.</p>
+<p align="center" dir="ltr"><a href="https://ghaylstack.github.io/launch/en/"><strong>Compare the three browser demos</strong></a> · <a href="https://ghaylstack.github.io/?lang=en#products">Browse guides by product</a> · <a href="https://ghaylstack.github.io/library/en/"><strong>Search all three handbooks</strong></a></p>
 
 <h3><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack">GhaylStack</a> · Build apps</h3>
 
@@ -23,6 +95,8 @@
 
 <p>Book vehicles, assign drivers and schedule maintenance based on mileage.<br>
 <a href="https://ghaylstack.github.io/fleet-demo/?lang=en"><strong>Try booking a trip</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/index.en.html#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=fleet&amp;lang=en#install">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">Latest&nbsp;release</a></p>
+
+</details>
 
 <details>
 <summary><strong>Try three examples and check your results</strong></summary>
@@ -70,4 +144,4 @@
 
 </details>
 
-<p>Report a bug or suggest a feature<br><a href="https://github.com/GhaylStack/ghaylstack/issues">GhaylStack</a> · <a href="https://github.com/GhaylStack/ghayl-ai/issues">Ghayl AI</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/issues">Ghayl Fleet</a></p>
+<p>Use the project links above for feedback on previews. Report a bug or suggest a feature for a released product below.<br><a href="https://github.com/GhaylStack/ghaylstack/issues">GhaylStack</a> · <a href="https://github.com/GhaylStack/ghayl-ai/issues">Ghayl AI</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/issues">Ghayl Fleet</a></p>
