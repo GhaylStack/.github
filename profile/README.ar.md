@@ -5,6 +5,8 @@
 
 <p align="center" dir="rtl"><strong>العربية</strong> · <a href="https://github.com/GhaylStack"><strong>English</strong></a><br>يمكنك تشغيل كل مشروع على خادمك بشكل مستقل.</p>
 
+<p align="center" dir="rtl"><a href="https://ghaylstack.github.io/launch/ar/"><strong>قارن بين التجارب الثلاث</strong></a> · <a href="https://ghaylstack.github.io/?lang=ar#products">تصفّح الأدلة حسب المنتج</a><br>جرّب الأمثلة أولًا، وتجنّب إدخال ملفات خاصة أو بيانات عملاء حقيقيين.</p>
+
 <h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · طوّر تطبيقك</h3>
 
 <p dir="rtl">طوّر تطبيقات ‎.NET بمساحات عمل مستقلة للمؤسسات ومسارات للموافقات وتذاكر الخدمة.<br>
@@ -19,6 +21,17 @@
 
 <p dir="rtl">احجز المركبات، وعيّن السائقين، وحدّد مواعيد الصيانة حسب المسافة المقطوعة.<br>
 <a href="https://ghaylstack.github.io/fleet-demo/?lang=ar"><strong>جرّب حجز رحلة</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/#tour"><strong>جولة في فليت</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=fleet&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">آخر&nbsp;إصدار</a></p>
+
+<details dir="rtl">
+<summary><strong>تتبّع مهمّة من البداية إلى النهاية</strong></summary>
+
+<ul dir="rtl">
+<li><strong>توجيه طلب</strong> · <a href="https://ghaylstack.github.io/docs/ar/organizations/">ضبط الأقسام وصلاحيات الوصول</a> · <a href="https://ghaylstack.github.io/docs/ar/workflows/">تحديد المراجعين والمفوّضين</a></li>
+<li><strong>التحقّق من إجابة</strong> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/processing/">معالجة الملفات</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/ar/knowledge/">الرجوع إلى مصدر الاستشهاد</a></li>
+<li><strong>متابعة المركبات</strong> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/trips/">قراءات الرحلات</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/ar/maintenance/">مواعيد الصيانة</a></li>
+</ul>
+
+</details>
 
 <details dir="rtl">
 <summary><strong>واجهات المشاريع ببيانات تجريبية</strong></summary>

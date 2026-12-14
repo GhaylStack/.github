@@ -5,6 +5,8 @@
 
 <p align="center" dir="ltr"><strong>English</strong> · <a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md"><strong>العربية</strong></a><br>Run each project independently on your own server.</p>
 
+<p align="center" dir="ltr"><a href="https://ghaylstack.github.io/launch/en/"><strong>Compare the three browser demos</strong></a> · <a href="https://ghaylstack.github.io/?lang=en#products">Browse guides by product</a><br>Try the sample records first. Keep private files and real customer data out of the demos.</p>
+
 <h3><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack">GhaylStack</a> · Build apps</h3>
 
 <p>Build a .NET app with separate workspaces, approval workflows and service tickets.<br>
@@ -19,6 +21,17 @@
 
 <p>Book vehicles, assign drivers and schedule maintenance based on mileage.<br>
 <a href="https://ghaylstack.github.io/fleet-demo/?lang=en"><strong>Try booking a trip</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/index.en.html#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=fleet&amp;lang=en#install">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">Latest&nbsp;release</a></p>
+
+<details>
+<summary><strong>Follow a task from start to finish</strong></summary>
+
+<ul dir="ltr">
+<li><strong>Route a request</strong> · <a href="https://ghaylstack.github.io/docs/en/organizations/">Set up departments and access</a> · <a href="https://ghaylstack.github.io/docs/en/workflows/">Assign reviewers and delegates</a></li>
+<li><strong>Verify an answer</strong> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/processing/">Check how files are processed</a> · <a href="https://ghaylstack.github.io/ghayl-ai/docs/en/knowledge/">Trace a citation</a></li>
+<li><strong>Manage vehicle use</strong> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/trips/">Read trip records</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/maintenance/">Check maintenance schedules</a></li>
+</ul>
+
+</details>
 
 <details>
 <summary><strong>Screenshots with sample data</strong></summary>
