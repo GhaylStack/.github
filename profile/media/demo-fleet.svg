@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="204" viewBox="0 0 360 204" color="#ffb77e" fill="none" role="img" aria-labelledby="title">
+<title id="title">Ghayl Fleet</title>
+<defs>
+<radialGradient id="light" cx=".55" cy=".28" r=".9"><stop stop-color="#6b3b31"/><stop offset="1" stop-color="#09182a"/></radialGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="currentColor" opacity=".23"/></pattern>
+</defs>
+<rect x="1" y="1" width="358" height="202" rx="19" fill="url(#light)" stroke="#ffb77e" stroke-opacity=".6"/>
+<rect x="3" y="3" width="354" height="137" rx="18" fill="url(#dots)"/>
+<path d="M24 30v-8h8M324 22h10v10M24 138h312" opacity=".5" stroke="currentColor" stroke-width="2"/>
+<g stroke="currentColor" stroke-width="3">
+<path d="M70 102Q118 74 161 100T252 87L275 63" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="73" cy="102" r="7" fill="currentColor"/>
+<path d="M250 45a22 22 0 1 1 44 0q0 14-22 37-22-23-22-37Z" fill="#60312b"/><circle cx="272" cy="45" r="7"/>
+<path d="M97 85L112 79L134 50Q138 45 148 45H183Q191 45 198 54L217 76L237 85Q242 87 242 94V107H97Z" stroke-linejoin="round" fill="#4c302a"/>
+<path d="M126 76L144 54H164V76ZM173 54H187L206 76H173Z" fill="currentColor" stroke-width="1"/>
+<circle cx="127" cy="108" r="14" fill="#271d2d"/><circle cx="209" cy="108" r="14" fill="#271d2d"/>
+<path d="M101 94h10M228 94h10M167 86h8M87 128h165" stroke-linecap="round"/></g>
+<text x="24" y="181" style="font:bold 33px Arial,sans-serif;letter-spacing:-1px" fill="white">Ghayl Fleet</text>
+<path d="M301 172l22-21m-20 0h20v20" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

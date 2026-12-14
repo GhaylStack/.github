@@ -5,7 +5,9 @@
 
 <p align="center" dir="ltr"><strong>English</strong> · <a href="https://github.com/GhaylStack/.github/blob/main/profile/README.ar.md"><strong>العربية</strong></a><br>Run each project independently on your own server.</p>
 
-<p align="center" dir="ltr"><a href="https://ghaylstack.github.io/launch/en/"><strong>Compare the three browser demos</strong></a> · <a href="https://ghaylstack.github.io/?lang=en#products">Browse guides by product</a><br>Try the sample records first. Keep private files and real customer data out of the demos.</p>
+<p align="center" dir="ltr"><a href="https://ghaylstack.github.io/demo/?lang=en"><img src="media/demo-stack.svg" width="32%" alt="GhaylStack · Create a ticket"></a> <a href="https://ghaylstack.github.io/ghayl-ai/en/demo/"><img src="media/demo-ai.svg" width="32%" alt="Ghayl AI · Check a citation"></a> <a href="https://ghaylstack.github.io/fleet-demo/?lang=en"><img src="media/demo-fleet.svg" width="32%" alt="Ghayl Fleet · Book a vehicle"></a></p>
+
+<p align="center" dir="ltr"><a href="https://ghaylstack.github.io/launch/en/"><strong>Compare the three browser demos</strong></a> · <a href="https://ghaylstack.github.io/?lang=en#products">Browse guides by product</a> · <a href="https://ghaylstack.github.io/library/en/"><strong>Search all three handbooks</strong></a><br>Try the sample records first. Keep private files and real customer data out of the demos.</p>
 
 <h3><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack">GhaylStack</a> · Build apps</h3>
 
@@ -21,6 +23,19 @@
 
 <p>Book vehicles, assign drivers and schedule maintenance based on mileage.<br>
 <a href="https://ghaylstack.github.io/fleet-demo/?lang=en"><strong>Try booking a trip</strong></a> · <a href="https://ghaylstack.github.io/ghayl-fleet/index.en.html#tour"><strong>Tour</strong></a> · <a href="https://ghaylstack.github.io/easy/?app=fleet&amp;lang=en#install">Setup</a> · <a href="https://ghaylstack.github.io/ghayl-fleet/docs/en/">Docs</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/releases/latest">Latest&nbsp;release</a></p>
+
+<details>
+<summary><strong>Try three examples and check your results</strong></summary>
+
+<ol>
+<li><a href="https://ghaylstack.github.io/demo/?lang=en#tickets">Open the ticket list</a>. Create a ticket with a fictional subject, then search for the same subject. Change the filter and check whether its status still matches.</li>
+<li><a href="https://ghaylstack.github.io/ghayl-ai/en/demo/#retention">Read the sample policy</a>. Open the citation and identify which date starts the seven-year period. The example uses the file closure date. The next question asks about authority the passage never specifies.</li>
+<li><a href="https://ghaylstack.github.io/fleet-demo/?lang=en">Return a vehicle</a>. Choose a route, approve the booking and change the return reading. Compare the estimated distance with the actual distance. Verify the final cost using the displayed rate.</li>
+</ol>
+
+<p>These browser exercises use synthetic records. A successful exercise does not verify your own deployment. Use a test environment for installation, access checks and recovery drills.</p>
+
+</details>
 
 <details>
 <summary><strong>Follow a task from start to finish</strong></summary>
