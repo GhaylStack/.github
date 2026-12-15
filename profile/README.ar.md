@@ -64,7 +64,7 @@
 <tr>
   <th scope="row" align="right"><img src="media/pilot.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-pilot/blob/main/README.ar.md">غيل بايلوت</a></th>
   <td align="right"><a href="https://ghaylstack.github.io/ghayl-pilot/demo.html?lang=ar">عاين أوامر سطح المكتب</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-pilot/releases/download/v1.0.0/ghayl-pilot-1.0.0-source.zip" title="Ghayl Pilot · v1.0.0">ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-pilot/releases/download/v1.1.0/ghayl-pilot-1.1.0-source.zip" title="Ghayl Pilot · v1.1.0">ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/frames.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/GhaylStack.github.io/blob/main/frames/README.ar.md">غيل فريمز</a></th>
