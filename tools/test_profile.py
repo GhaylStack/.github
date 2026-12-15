@@ -88,7 +88,7 @@ class ProfileTest(TestCase):
         for language in ("ar", "en"):
             profile = Profile(language)
             rows = profile.directory
-            self.assertEqual(len(rows), 11)
+            self.assertEqual(len(rows), 13)
             self.assertTrue(all(len(row) == 3 for row in rows))
             suffix = "/blob/main/README.ar.md" if language == "ar" else ""
             self.assertEqual([row[0] for row in rows[:3]], [
@@ -104,18 +104,30 @@ class ProfileTest(TestCase):
                 ORG + "ghayl-ai/releases/download/v1.0.0/ghayl-ai-1.0.0.tar.gz",
                 ORG + "ghayl-fleet/releases/download/v1.1.0/ghayl-fleet-v1.1.0.zip",
             ])
-            for key, row in zip(PREVIEWS, rows[3:], strict=True):
+            for key, row in zip(PREVIEWS, rows[3:11], strict=True):
                 repo = f"ghayl-{key}/"
-                source = "tree/preview" if language == "en" else "blob/preview/README.ar.md"
+                source = "tree/main" if language == "en" else "blob/main/README.ar.md"
                 self.assertEqual(row, [
                     ORG + repo + source,
                     SITE + repo + ("index.en.html" if language == "en" else ""),
-                    ORG + repo + "archive/refs/heads/preview.zip",
+                    ORG + repo + "archive/refs/heads/main.zip",
                 ])
                 self.assertIn("/" + repo + "docs/", profile.destinations)
 
+            self.assertEqual(rows[11], [
+                ORG + "ghayl-pilot" + suffix,
+                SITE + f"ghayl-pilot/demo.html?lang={language}",
+                ORG + "ghayl-pilot/releases/download/v1.0.0/ghayl-pilot-1.0.0-source.zip",
+            ])
+            site_repo = ORG + "GhaylStack.github.io/"
+            self.assertEqual(rows[12], [
+                site_repo + ("tree/main/frames" if language == "en" else "blob/main/frames/README.ar.md"),
+                SITE + f"frames/Ghayl-Frames.html?lang={language}&template=tutorial",
+                site_repo + "releases/download/frames-v1.0.0/Ghayl-Frames-1.0.0.zip",
+            ])
+
     def test_directory_artwork(self):
-        for key in ("wadi", *PREVIEWS):
+        for key in ("wadi", "frames", *PREVIEWS):
             path = f"media/{key}.svg"
             for language in ("en", "ar"):
                 self.assertIn(path, Profile(language).local_assets)
