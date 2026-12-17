@@ -24,42 +24,42 @@
 <tr>
   <th scope="row" align="left"><img src="media/flow.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-flow/tree/main">Flow</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-flow/index.en.html">Route a request</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-flow/archive/refs/heads/main.zip" title="Flow · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-flow/archive/refs/tags/v1.0.0.zip" title="Flow · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/docs.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-docs/tree/main">Docs</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-docs/index.en.html">Track a letter</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-docs/archive/refs/heads/main.zip" title="Docs · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-docs/archive/refs/tags/v1.0.0.zip" title="Docs · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/studio.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-studio/tree/main">Studio</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-studio/index.en.html">Design a form</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-studio/archive/refs/heads/main.zip" title="Studio · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-studio/archive/refs/tags/v1.0.0.zip" title="Studio · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/assets.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-assets/tree/main">Assets</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-assets/index.en.html">Trace a handover</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-assets/archive/refs/heads/main.zip" title="Assets · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-assets/archive/refs/tags/v1.0.0.zip" title="Assets · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/geo.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-geo/tree/main">Geo</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-geo/index.en.html">Find nearby assets</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-geo/archive/refs/heads/main.zip" title="Geo · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-geo/archive/refs/tags/v1.0.0.zip" title="Geo · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/projects.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-projects/tree/main">Projects</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-projects/index.en.html">Find a blocker</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-projects/archive/refs/heads/main.zip" title="Projects · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-projects/archive/refs/tags/v1.0.0.zip" title="Projects · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/insight.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-insight/tree/main">Insight</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-insight/index.en.html">Check a sales total</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-insight/archive/refs/heads/main.zip" title="Insight · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-insight/archive/refs/tags/v1.0.0.zip" title="Insight · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/shield.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-shield/tree/main">Shield</a></th>
   <td align="left"><a href="https://ghaylstack.github.io/ghayl-shield/index.en.html">Review vendor risk</a></td>
-  <td><a href="https://github.com/GhaylStack/ghayl-shield/archive/refs/heads/main.zip" title="Shield · Source ZIP">Source ZIP</a></td>
+  <td><a href="https://github.com/GhaylStack/ghayl-shield/archive/refs/tags/v1.0.0.zip" title="Shield · Source ZIP">Source ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="left"><img src="media/pilot.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-pilot">Ghayl Pilot</a></th>
@@ -75,7 +75,7 @@
 </table>
 </div>
 
-<p><strong>Before downloading</strong> · GhaylStack offers a CLI and project template. AI and Fleet offer versioned source packages. Each <strong>Source ZIP</strong> contains the current released source code (v1.0.0). Use a test environment and keep private data out of demos.</p>
+<p><strong>Before downloading</strong> · GhaylStack offers a CLI and project template. AI and Fleet offer versioned source packages. Each <strong>Source ZIP</strong> points to the v1.0.0 tag. Check the latest fixes on the product’s main branch before deployment. Use a test environment and keep private data out of demos.</p>
 
 <details>
 <summary><strong>Read the eight product guides</strong></summary>
