@@ -117,13 +117,12 @@ class ProfileTest(TestCase):
             self.assertEqual(rows[11], [
                 ORG + "ghayl-pilot" + suffix,
                 SITE + f"ghayl-pilot/demo.html?lang={language}",
-                ORG + "ghayl-pilot/releases/download/v1.1.0/ghayl-pilot-1.1.0-source.zip",
+                ORG + "ghayl-pilot/releases/download/v1.2.0/ghayl-pilot-1.2.0-source.zip",
             ])
-            site_repo = ORG + "GhaylStack.github.io/"
             self.assertEqual(rows[12], [
-                site_repo + ("tree/main/frames" if language == "en" else "blob/main/frames/README.ar.md"),
+                ORG + "ghayl-frames" + suffix,
                 SITE + f"frames/Ghayl-Frames.html?lang={language}&template=tutorial",
-                site_repo + "releases/download/frames-v1.0.0/Ghayl-Frames-1.0.0.zip",
+                ORG + "ghayl-frames/releases/download/v1.3.0/Ghayl-Frames-1.3.0.zip",
             ])
 
     def test_directory_artwork(self):
