@@ -110,14 +110,14 @@ class ProfileTest(TestCase):
                 self.assertEqual(row, [
                     ORG + repo + source,
                     SITE + repo + ("index.en.html" if language == "en" else ""),
-                    ORG + repo + "archive/refs/heads/main.zip",
+                    ORG + repo + "archive/refs/tags/v1.0.0.zip",
                 ])
                 self.assertIn("/" + repo + "docs/", profile.destinations)
 
             self.assertEqual(rows[11], [
                 ORG + "ghayl-pilot" + suffix,
                 SITE + f"ghayl-pilot/demo.html?lang={language}",
-                ORG + "ghayl-pilot/releases/download/v1.0.0/ghayl-pilot-1.0.0-source.zip",
+                ORG + "ghayl-pilot/releases/download/v1.1.0/ghayl-pilot-1.1.0-source.zip",
             ])
             site_repo = ORG + "GhaylStack.github.io/"
             self.assertEqual(rows[12], [
