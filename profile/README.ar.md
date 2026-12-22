@@ -4,11 +4,15 @@
 
 <p dir="rtl">نطوّر في غَيْل ستاك تطبيقات مفتوحة المصدر بالعربية والإنجليزية. جرّب مهمّة في متصفّحك، وافتح الكود الذي ينفّذها، ثم اختبر ما يحدث عند تغيير شرط واحد.</p>
 
-<h2 dir="rtl">هل يحتاج طلب بقيمة ٥٠٠ إلى مراجعة ثانية؟</h2>
+<h2 dir="rtl">اختبر مشروعين مع <bdi>Codex</bdi></h2>
 
-<p dir="rtl">في <a href="https://ghaylstack.github.io/ghayl-flow/#example"><strong>تجربة غَيْل فلو</strong></a>، اختر طلب الشراء بقيمة ٥٠٠. ارفع حدّ المراجعة المالية من ٥٠٠ إلى ٥٢٥. لماذا اختفت خطوة المالية من مسار الموافقة؟</p>
+<p dir="rtl"><strong>غَيْل فريمز · هل يكشف طول الفيديو فرق إطار واحد؟</strong><br>
+قسّم مشهدًا عند الثانية السادسة، ثم حرّك موضع القطع إطارًا واحدًا إلى اليمين. ستبقى المدّة ١٣ ثانية.<br>
+<a href="https://ghaylstack.github.io/frames/Ghayl-Frames.html?lang=ar&amp;template=launch">افتح المحرّر</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/frames-cut">اختبر موضع القطع والتراجع عنه</a></p>
 
-<p dir="rtl"><a href="https://github.com/GhaylStack/ghayl-flow/blob/1900e7cd43e5c3e924bd3157cdb19c07e2af5b53/site/example.js#L22-L26">اقرأ شرط المقارنة</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/flow-threshold">شغّل الاختبارات الثلاثة ووسّعها مع <bdi>Codex</bdi></a></p>
+<p dir="rtl"><strong>غَيْل فلو · هل يحتاج طلب بقيمة ٥٠٠ إلى مراجعة ثانية؟</strong><br>
+ثبّت مبلغ الطلب عند ٥٠٠ وارفع حدّ المراجعة المالية من ٥٠٠ إلى ٥٢٥. لماذا اختفت خطوة المالية؟<br>
+<a href="https://ghaylstack.github.io/ghayl-flow/#example">جرّب مسار الموافقة</a> · <a href="https://github.com/GhaylStack/ghayl-flow/blob/1900e7cd43e5c3e924bd3157cdb19c07e2af5b53/site/example.js#L22-L26">اقرأ شرط المقارنة</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/flow-threshold">شغّل الاختبارات الثلاثة</a></p>
 
 <h2 dir="rtl">استكشف المشاريع</h2>
 

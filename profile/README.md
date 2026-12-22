@@ -4,11 +4,15 @@
 
 <p>GhaylStack builds open-source apps in English and Arabic. Try a workflow in your browser, inspect the code behind it and test what happens when one rule changes.</p>
 
-<h2>Does a purchase of 500 need a second review?</h2>
+<h2>Test two projects with Codex</h2>
 
-<p>In <a href="https://ghaylstack.github.io/ghayl-flow/index.en.html#example"><strong>Ghayl Flow’s browser demo</strong></a>, select the 500 purchase. Move the finance threshold from 500 to 525. Why does Finance drop out of the approval path?</p>
+<p><strong>Ghayl Frames · Can a 13-second edit be off by one frame?</strong><br>
+Split a scene at six seconds, then move the cut one frame to the right. The running time stays the same.<br>
+<a href="https://ghaylstack.github.io/frames/Ghayl-Frames.html?lang=en&amp;template=launch">Open the editor</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/frames-cut">Test the cut and undo it</a></p>
 
-<p><a href="https://github.com/GhaylStack/ghayl-flow/blob/1900e7cd43e5c3e924bd3157cdb19c07e2af5b53/site/example.js#L22-L26">Inspect the comparison</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/flow-threshold">Run three tests and extend them with Codex</a></p>
+<p><strong>Ghayl Flow · Does a purchase of 500 need a second review?</strong><br>
+Keep the purchase at 500. Raise the finance threshold from 500 to 525. Why does Finance drop out?<br>
+<a href="https://ghaylstack.github.io/ghayl-flow/index.en.html#example">Try the workflow</a> · <a href="https://github.com/GhaylStack/ghayl-flow/blob/1900e7cd43e5c3e924bd3157cdb19c07e2af5b53/site/example.js#L22-L26">Inspect the comparison</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/flow-threshold">Run three boundary tests</a></p>
 
 <h2>Explore the projects</h2>
 
