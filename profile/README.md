@@ -4,7 +4,9 @@
 
 <p>GhaylStack builds open-source apps in English and Arabic. Try a workflow in your browser, inspect the code behind it and test what happens when one rule changes.</p>
 
-<h2>Test two projects with Codex</h2>
+<h2>Learn Codex with GhaylStack</h2>
+
+<p><a href="https://github.com/GhaylStack/.github/tree/main/labs/learn-codex"><strong>Start with four coding exercises</strong></a> · Write a testable task, review a change, set project instructions and test a bilingual interface.</p>
 
 <p><strong>Ghayl Frames · Can a 13-second edit be off by one frame?</strong><br>
 Split a scene at six seconds, then move the cut one frame to the right. The running time stays the same.<br>
