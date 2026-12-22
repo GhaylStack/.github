@@ -1,19 +1,31 @@
-<p align="center"><img src="media/wadi.svg" width="100%" alt="GhaylStack · غَيْل"></p>
+<p align="center"><img src="media/wadi.svg" width="100%" alt="غَيْل ستاك · طوّر تطبيقات مفتوحة المصدر مع Codex"></p>
 
-<p align="center" dir="rtl"><a href="https://github.com/GhaylStack"><strong>English</strong></a> · <strong>العربية</strong>　 اختر مهمّة لتجربتها ببيانات افتراضية، أو افتح اسم المنتج لتصفّح الشفرة.</p>
+<p align="center" dir="rtl"><a href="https://ghaylstack.github.io/products/ar/">ابحث عن تطبيق</a>　·　<a href="https://www.youtube.com/@GhaylStack">يوتيوب</a>　·　<a href="https://github.com/GhaylStack" dir="ltr">English</a></p>
+
+<p dir="rtl">نطوّر في غَيْل ستاك تطبيقات مفتوحة المصدر بالعربية والإنجليزية. جرّب مهمّة في متصفّحك، وافتح الكود الذي ينفّذها، ثم اختبر ما يحدث عند تغيير شرط واحد.</p>
+
+<h2 dir="rtl">هل يحتاج طلب بقيمة ٥٠٠ إلى مراجعة ثانية؟</h2>
+
+<p dir="rtl">في <a href="https://ghaylstack.github.io/ghayl-flow/#example"><strong>تجربة غَيْل فلو</strong></a>، اختر طلب الشراء بقيمة ٥٠٠. ارفع حدّ المراجعة المالية من ٥٠٠ إلى ٥٢٥. لماذا اختفت خطوة المالية من مسار الموافقة؟</p>
+
+<p dir="rtl"><a href="https://github.com/GhaylStack/ghayl-flow/blob/1900e7cd43e5c3e924bd3157cdb19c07e2af5b53/site/example.js#L22-L26">اقرأ شرط المقارنة</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/flow-threshold">شغّل الاختبارات الثلاثة ووسّعها مع <bdi>Codex</bdi></a></p>
+
+<h2 dir="rtl">استكشف المشاريع</h2>
+
+<p dir="rtl">افتح اسم المشروع للاطّلاع على الكود. تستخدم تجارب المتصفّح بيانات افتراضية.</p>
 
 <div align="center">
 <table dir="rtl">
-<thead><tr><th scope="col" width="205">المنتج</th><th scope="col" width="398">جرّب في المتصفح</th><th scope="col" width="185">التنزيل</th></tr></thead>
+<thead><tr><th scope="col" width="205">المشروع</th><th scope="col" width="435">جرّب في المتصفح</th><th scope="col" width="145">التنزيل</th></tr></thead>
 <tbody>
 <tr>
   <th scope="row" align="right"><img src="media/stack.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/demo/?lang=ar#tickets">افتح تذكرة خدمة</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/demo/?lang=ar#tickets">تتبّع تذكرة خدمة</a></td>
   <td><a href="https://github.com/GhaylStack/ghaylstack/releases/download/v1.1.0/ghaylstack-1.1.0-source.zip" title="GhaylStack · v1.1.0">ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/ai.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-ai/ar/demo/#retention">تحقّق من استشهاد</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-ai/ar/demo/#retention">قارن الإجابة بمصدرها</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-ai/releases/download/v1.0.0/ghayl-ai-1.0.0.tar.gz" title="غيل AI · TAR.GZ">TAR.GZ</a></td>
 </tr>
 <tr>
@@ -28,37 +40,37 @@
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/docs.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-docs/blob/main/README.ar.md">غيل دوكس</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-docs/">تابع خطابًا واردًا</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-docs/">اربط الرد بالخطاب الأصلي</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-docs/archive/refs/tags/v1.0.0.zip" title="غيل دوكس · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/studio.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-studio/blob/main/README.ar.md">غيل ستوديو</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-studio/">صمّم نموذجًا</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-studio/">أظهر حقلًا بحسب الإجابة</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-studio/archive/refs/tags/v1.0.0.zip" title="غيل ستوديو · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/assets.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-assets/blob/main/README.ar.md">غيل للأصول</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-assets/">تتبّع عهدة</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-assets/">تتبّع تسليم جهاز</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-assets/archive/refs/tags/v1.0.0.zip" title="غيل للأصول · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/geo.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-geo/blob/main/README.ar.md">غيل جيو</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-geo/">حدّد الأصول القريبة</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-geo/">حدّد المواقع التي تنتظر الفحص</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-geo/archive/refs/tags/v1.0.0.zip" title="غيل جيو · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/projects.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-projects/blob/main/README.ar.md">غيل للمشاريع</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-projects/">اكتشف سبب التأخّر</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-projects/">وزّع العمل حسب وقت الفريق</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-projects/archive/refs/tags/v1.0.0.zip" title="غيل للمشاريع · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/insight.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-insight/blob/main/README.ar.md">غيل إنسايت</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-insight/">راجع إجمالي المبيعات</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-insight/">طابق إجمالي المبيعات</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-insight/archive/refs/tags/v1.0.0.zip" title="غيل إنسايت · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/shield.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-shield/blob/main/README.ar.md">غيل شيلد</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/ghayl-shield/">راجع مخاطر المورّد</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/ghayl-shield/">راجع صلاحيات الوصول</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-shield/archive/refs/tags/v1.0.0.zip" title="غيل شيلد · شفرة ZIP">شفرة ZIP</a></td>
 </tr>
 <tr>
@@ -68,14 +80,16 @@
 </tr>
 <tr>
   <th scope="row" align="right"><img src="media/frames.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/GhaylStack/ghayl-frames/blob/main/README.ar.md">غيل فريمز</a></th>
-  <td align="right"><a href="https://ghaylstack.github.io/frames/Ghayl-Frames.html?lang=ar&amp;template=tutorial">حوّل نصًا إلى فيديو تعليمي</a></td>
+  <td align="right"><a href="https://ghaylstack.github.io/frames/Ghayl-Frames.html?lang=ar&amp;template=tutorial">حوّل درسًا في Git إلى فيديو</a></td>
   <td><a href="https://github.com/GhaylStack/ghayl-frames/releases/download/v1.3.0/Ghayl-Frames-1.3.0.zip" title="Ghayl Frames · v1.3.0">ZIP</a></td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<p dir="rtl"><strong>قبل التنزيل</strong> · يوفّر غيل ستاك أداة سطر الأوامر وقالب المشروع. تتوفر شفرة غيل AI وفليت في حزم تحمل رقم الإصدار. ترتبط ملفات «شفرة ZIP» بوسم الإصدار v1.0.0. راجع أحدث الإصلاحات في الفرع الرئيسي للمنتج قبل النشر. شغّلها في بيئة اختبار، وتجنّب إدخال بيانات خاصة في التجارب.</p>
+<p dir="rtl">للتشغيل المحلي، استخدم بيئة اختبار وبيانات افتراضية. تشير روابط «شفرة ZIP» الثمانية إلى وسم الإصدار <bdi>v1.0.0</bdi>. راجع آخر التغييرات على الفرع الرئيسي لكل مشروع قبل النشر.</p>
+
+<h2 dir="rtl">الأدلة والأمثلة</h2>
 
 <details dir="rtl">
 <summary><strong>أدلة المنتجات</strong></summary>
@@ -89,12 +103,12 @@
 
 <p align="center" dir="rtl"><a href="https://ghaylstack.github.io/demo/?lang=ar"><img src="media/demo-stack.svg" width="32%" alt="GhaylStack · أنشئ تذكرة"></a> <a href="https://ghaylstack.github.io/ghayl-ai/ar/demo/"><img src="media/demo-ai.svg" width="32%" alt="Ghayl AI · راجع اقتباسًا"></a> <a href="https://ghaylstack.github.io/fleet-demo/?lang=ar"><img src="media/demo-fleet.svg" width="32%" alt="Ghayl Fleet · احجز مركبة"></a></p>
 
-<p align="center" dir="rtl"><a href="https://ghaylstack.github.io/launch/ar/"><strong>قارن بين التجارب الثلاث</strong></a> · <a href="https://ghaylstack.github.io/?lang=ar#products">تصفّح الأدلة حسب المنتج</a> · <a href="https://ghaylstack.github.io/library/ar/"><strong>ابحث في أدلة المنتجات الثلاثة</strong></a></p>
+<p align="center" dir="rtl"><a href="https://ghaylstack.github.io/launch/ar/"><strong>قارن بين التجارب الثلاث</strong></a> · <a href="https://ghaylstack.github.io/library/ar/"><strong>ابحث في أدلة المنتجات الثلاثة</strong></a></p>
 
 <h3 dir="rtl"><img src="media/stack.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghaylstack/blob/main/README.ar.md">غيل ستاك</a> · طوّر تطبيقك</h3>
 
 <p dir="rtl">طوّر تطبيقات ‎.NET بمساحات عمل مستقلة للمؤسسات ومسارات للموافقات وتذاكر الخدمة.<br>
-<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب المحاكاة</strong></a> · <a href="https://ghaylstack.github.io/downloads/">NuGet</a> · <a href="https://ghaylstack.github.io/easy/?app=stack&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
+<a href="https://ghaylstack.github.io/demo/?lang=ar"><strong>جرّب المحاكاة</strong></a> · <a href="https://ghaylstack.github.io/downloads/">أداة الأوامر وقالب المشروع</a> · <a href="https://ghaylstack.github.io/easy/?app=stack&amp;lang=ar#install">التشغيل</a> · <a href="https://ghaylstack.github.io/docs/ar/">الدليل</a> · <a href="https://github.com/GhaylStack/ghaylstack/releases/latest">آخر&nbsp;إصدار</a></p>
 
 <h3 dir="rtl"><img src="media/ai.svg" width="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/GhaylStack/ghayl-ai/blob/main/README.ar.md">غيل AI</a> · اسأل مستنداتك</h3>
 
@@ -154,4 +168,8 @@
 
 </details>
 
-<p dir="rtl">للملاحظات أو الإبلاغ عن مشكلة أو اقتراح ميزة، افتح اسم المنتج في الجدول.<br><a href="https://github.com/GhaylStack/ghaylstack/issues">غيل ستاك</a> · <a href="https://github.com/GhaylStack/ghayl-ai/issues">غيل AI</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/issues">غيل فليت</a></p>
+<h2 dir="rtl">شارك في تطوير المشاريع</h2>
+
+<p dir="rtl">هل ظهرت نتيجة غير متوقعة؟ افتح بلاغًا في مستودع المشروع، واذكر خطوات التجربة وما توقّعته وما ظهر لك. استخدم بيانات افتراضية. إذا كانت التفاصيل حسّاسة، اتّبع <a href="https://github.com/GhaylStack/.github/blob/main/SECURITY.md">سياسة الأمان</a>.</p>
+
+<p dir="rtl"><a href="https://github.com/GhaylStack/.github/blob/main/CONTRIBUTING.md">دليل المساهمة</a> · <a href="https://github.com/GhaylStack/ghaylstack/issues">بلاغات غيل ستاك</a> · <a href="https://github.com/GhaylStack/ghayl-ai/issues">بلاغات غيل AI</a> · <a href="https://github.com/GhaylStack/ghayl-fleet/issues">بلاغات غيل فليت</a></p>
