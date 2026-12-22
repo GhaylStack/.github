@@ -8,6 +8,8 @@
 
 <p dir="rtl"><a href="https://github.com/GhaylStack/.github/blob/main/labs/learn-codex/README.ar.md"><strong>ابدأ بأربعة تمارين عملية</strong></a> · اكتب طلبًا قابلًا للاختبار، وراجع تغييرًا، وأنشئ تعليمات المشروع، واختبر واجهة باللغتين.</p>
 
+<p dir="rtl"><a href="https://ghaylstack.github.io/learn/ar/"><strong>جرّب تحدّيًا في المتصفّح</strong></a> · حدّد القيمة التي يفشل عندها الاختبار، ثم اختر من بين ١٣ مشروعًا وتدرّب بالعربية أو الإنجليزية.</p>
+
 <p dir="rtl"><strong>غَيْل فريمز · هل يكشف طول الفيديو فرق إطار واحد؟</strong><br>
 قسّم مشهدًا عند الثانية السادسة، ثم حرّك موضع القطع إطارًا واحدًا إلى اليمين. ستبقى المدّة ١٣ ثانية.<br>
 <a href="https://ghaylstack.github.io/frames/Ghayl-Frames.html?lang=ar&amp;template=launch">افتح المحرّر</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/frames-cut">اختبر موضع القطع والتراجع عنه</a></p>

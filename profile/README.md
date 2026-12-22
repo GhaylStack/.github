@@ -8,6 +8,8 @@
 
 <p><a href="https://github.com/GhaylStack/.github/tree/main/labs/learn-codex"><strong>Start with four coding exercises</strong></a> · Write a testable task, review a change, set project instructions and test a bilingual interface.</p>
 
+<p><a href="https://ghaylstack.github.io/learn/"><strong>Try a challenge in your browser</strong></a> · Find the one value that breaks a test, then explore guided exercises across 13 projects. The challenges are available in English and Arabic.</p>
+
 <p><strong>Ghayl Frames · Can a 13-second edit be off by one frame?</strong><br>
 Split a scene at six seconds, then move the cut one frame to the right. The running time stays the same.<br>
 <a href="https://ghaylstack.github.io/frames/Ghayl-Frames.html?lang=en&amp;template=launch">Open the editor</a> · <a href="https://github.com/GhaylStack/.github/tree/main/labs/frames-cut">Test the cut and undo it</a></p>
